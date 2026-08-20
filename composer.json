@@ -1,0 +1,17 @@
+{
+  "name": "careerstudiomax/cstm2",
+  "description": "Official PHP SDK for the CSTM-2 CareerStudioMax Model API",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": { "CareerStudioMax\\CSTM2\\": "src/" }
+  },
+  "homepage": "https://careerstudiomax.com/developer",
+  "support": { "source": "https://github.com/owolat4real/cstm2-php" }
+}
+
